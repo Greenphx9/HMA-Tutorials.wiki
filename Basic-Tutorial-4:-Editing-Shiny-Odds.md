@@ -14,7 +14,9 @@ Open up HMA, choose your home, and in the goto search bar, search for "shiny odd
 From here, press **scripts**. You should see **shiny.odds**. If you do not see it, you may be editing an unsupported ROM (eg: German Fire Red) or a Decomp Hack, which may have shifted the shiny odd values around. You will have to find the odds manually if you are editing an unsupported ROM.
 
 # Compatibility Table
+**If your ROM is not listed here, it means it is not supported!
 | Game | Version | Language | Supported?
 |---|---|---|---|
 | Fire Red | v1.0 | English | Yes! |
-| Fire Red | v1.0 | English | Yes! |
+| Fire Red | v1.1 | English | Yes! |
+| Fire Red | v1.1 | English | Yes! |
