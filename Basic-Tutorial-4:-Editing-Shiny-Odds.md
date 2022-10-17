@@ -19,4 +19,14 @@ From here, press **scripts**. You should see **shiny.odds**. If you do not see i
 |---|---|---|---|
 | Fire Red | v1.0 | English | Yes! |
 | Fire Red | v1.1 | English | Yes! |
-| Fire Red | v1.1 | English | Yes! |
+| Leaf Green | v1.0 | English | Yes! |
+| Leaf Green | v1.1 | English | Yes! |
+| Emerald | v1.0 | English | Yes! |
+| Ruby | v1.0 | English | Yes! |
+| Ruby | v1.1 | English | Yes! |
+| Ruby | v1.2 | English | No. |
+| Sapphire | v1.0 | English | Yes! |
+| Sapphire | v1.1 | English | Yes! |
+| Sapphire | v1.2 | English | No. |
+| Gen 1-2, Gen 4-8 | Any | Any | No. HMA only supports Gen 3 games. |
+| Any | Any | Japanese, French, Spanish, Italian, German | No. |
