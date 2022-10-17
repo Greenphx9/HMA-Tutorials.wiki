@@ -7,6 +7,9 @@ Make sure you have:
 (HMA = HexManiacAdvance)
 
 ## Step 1: Finding the odds
+**Before you do anything, make a backup of your ROM by going to File, then pressing Export Backup.**
+![](https://i.imgur.com/WFdGkGQ.png)
+
 Open up HMA, choose your home, and in the goto search bar, search for "shiny odds". If you already have the rom open, press the 🏠 button on the toolbar, Edit->Goto, or press Control+G.
 
 ![](https://i.imgur.com/NZyAFbM.png)
