@@ -10,7 +10,7 @@ Make sure you have:
 **Before you do anything, make a backup of your ROM by going to File, then pressing Export Backup.**
 ![](https://i.imgur.com/WFdGkGQ.png)
 
-Open up HMA, choose your home, and in the goto search bar, search for "shiny odds". If you already have the rom open, press the 🏠 button on the toolbar, Edit->Goto, or press Control+G.
+Open up HMA, choose your ROM, and in the goto search bar, search for "shiny odds". If you already have the ROM open, press the 🏠 button on the toolbar, Edit->Goto, or press Control+G.
 
 ![](https://i.imgur.com/NZyAFbM.png)
 
@@ -59,3 +59,5 @@ Press Control+S to save, and it should've all worked!
 | Sapphire | v1.2 | English | No. |
 | Gen 1-2, Gen 4-8 | Any | Any | No. HMA only supports Gen 3 games. |
 | Any | Any | Japanese, French, Spanish, Italian, German | No. |
+| Fire Red rom With CFRU | v1.0 | English | No. The CFRU re-writes the shiny function. Editing the odds in HMA may bug things out. |
+| Decomp-Edited ROM | Any | Any | No. Anything added or removed shifts things around, which may make HMA not detect the shiny odds. |
